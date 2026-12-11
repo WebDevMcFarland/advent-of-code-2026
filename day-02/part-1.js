@@ -1,8 +1,8 @@
-import {readInput } from '../utils.js';
+// import {readInput } from '../utils.js';
 
-const input = readInput(import.meta.url);
+// const input = readInput(import.meta.url);
 
-// const input = 'vr'
+const input = 'vr'
 
 
 export default function part1(input){
